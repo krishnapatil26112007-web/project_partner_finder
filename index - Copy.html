@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Project Partner Finder</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Background image related to teamwork and project planning */
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.7)), 
+                        url('https://images.unsplash.com/photo-1531403001884-48a776f13a5a?auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-section {
+            max-width: 800px;
+            padding: 20px;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 4px 10px rgba(0,0,0,0.5);
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            line-height: 1.6;
+            font-weight: 300;
+            color: #f0f0f0;
+        }
+
+        .highlight {
+            color: #00d2ff;
+            font-weight: bold;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid transparent;
+        }
+
+        .btn-login {
+            background: #0077ff;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 119, 255, 0.4);
+        }
+
+        .btn-login:hover {
+            background: #0056cc;
+            transform: scale(1.05);
+        }
+
+        .btn-register {
+            background: transparent;
+            color: white;
+            border-color: white;
+        }
+
+        .btn-register:hover {
+            background: white;
+            color: #333;
+            transform: scale(1.05);
+        }
+
+        .features-summary {
+            margin-top: 60px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .f-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 2.2rem; }
+            .button-group { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero-section">
+        <h1>Find Your <span class="highlight">Perfect</span> Project Partner</h1>
+        
+        <p class="tagline">
+            Stop searching and start building! Whether you're in <b>Computer, Civil, or Mechanical</b>, 
+            our platform helps you connect with the right talent. <br>
+            <span class="highlight">Find your project partner easily</span> and turn your ideas into reality.
+        </p>
+
+        <div class="button-group">
+            <a href="login.html" class="btn btn-login">Login Now</a>
+            <a href="register.html" class="btn btn-register">Create Account</a>
+        </div>
+
+        <div class="features-summary">
+            <div class="f-item">✓ Multi-Department Support</div>
+            <div class="f-item">✓ Skill-Based Matching</div>
+            <div class="f-item">✓ Instant Connectivity</div>
+        </div>
+    </div>
+
+</body>
+</html>

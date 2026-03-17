@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Partner Finder</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                        url('https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1500&q=80');
+            background-size: cover;
+            background-attachment: fixed;
+            margin: 0;
+            color: #333;
+        }
+
+        header {
+            background: rgba(0, 119, 255, 0.9);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        header h1 { margin: 0; font-size: 2.5em; }
+        header p { font-style: italic; opacity: 0.9; }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            width: 260px;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+            border-top: 5px solid #0077ff;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h2 {
+            margin: 10px 0;
+            color: #0077ff;
+        }
+
+        .dept-tag {
+            display: inline-block;
+            background: #e1efff;
+            color: #0056cc;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .skills {
+            font-size: 0.9em;
+            color: #555;
+            min-height: 40px;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #0077ff;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #00b341; /* Changes to green on hover */
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Project Partner Finder</h1>
+    <p>Collaborate across departments and build something amazing.</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <span class="dept-tag">Computer</span>
+        <h2>Krishna</h2>
+        <p class="skills"><strong>Skills:</strong> HTML, CSS, React</p>
+        <button>Connect</button>
+    </div>
+
+    <div class="card">
+        <span class="dept-tag">Computer</span>
+        <h2>Jinal</h2>
+        <p class="skills"><strong>Skills:</strong> Python, JavaScript, SQL</p>
+        <button>Connect</button>
+    </div>
+
+    <div class="card">
+        <span class="dept-tag">Civil</span>
+        <h2>Rahul</h2>
+        <p class="skills"><strong>Skills:</strong> AutoCAD, Surveying, Revit</p>
+        <button>Connect</button>
+    </div>
+
+    <div class="card">
+        <span class="dept-tag">Civil</span>
+        <h2>Trusha</h2>
+        <p class="skills"><strong>Skills:</strong> UI Design, Structural Analysis</p>
+        <button>Connect</button>
+    </div>
+
+    <div class="card">
+        <span class="dept-tag">Mechanical</span>
+        <h2>Arjun</h2>
+        <p class="skills"><strong>Skills:</strong> SolidWorks, Thermodynamics</p>
+        <button>Connect</button>
+    </div>
+
+    <div class="card">
+        <span class="dept-tag">Mechanical</span>
+        <h2>Sneha</h2>
+        <p class="skills"><strong>Skills:</strong> Robotics, MATLAB, CAD</p>
+        <button>Connect</button>
+    </div>
+
+</div>
+
+</body>
+</html>
